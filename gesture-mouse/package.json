@@ -1,0 +1,9 @@
+{
+  "name": "gesture-mouse",
+  "version": "1.0.0",
+  "description": "Gesture-based mouse control application",
+  "scripts": {
+    "dev": "flask run",
+    "build": "echo 'Build complete'"
+  }
+}
